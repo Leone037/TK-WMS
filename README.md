@@ -360,6 +360,5 @@ python tests/smoke_test.py
 
 - GitHub：[@Leone037](https://github.com/Leone037)
 - 在线演示：[https://leone037.github.io/TK-WMS/](https://leone037.github.io/TK-WMS/)
-- 适合岗位方向：FDE / AI 应用工程师 / 全栈开发 / 业务系统落地
 
 本项目为个人作品，公开仓库和在线演示用于作品展示与交流。完整后端源码、数据库结构和真实业务数据不公开，也未授予商业复制或再分发许可；第三方依赖遵循各自许可证。
